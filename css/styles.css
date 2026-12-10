@@ -158,6 +158,7 @@ p {
 
 .footer_container p{
   color: white;
+  margin: 0;
 }
 
 .footer_container div h4{
